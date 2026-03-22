@@ -30,7 +30,7 @@
 
 ## About
 
-Second-year at BIT Mesra building at the intersection of **full-stack engineering** and **AI/ML systems**. I care about software that ships, scales, and thinks.
+Third-year at BIT Mesra building at the intersection of **full-stack engineering** and **AI/ML systems**. I care about software that ships, scales, and thinks.
 
 Currently focused on real-time analytics, RAG architectures, and writing code that solves problems worth solving.
 
