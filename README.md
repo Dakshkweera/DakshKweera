@@ -1,6 +1,6 @@
 <div align="center">
 
-```
+```text
  ██████╗  █████╗ ██╗  ██╗███████╗██╗  ██╗    ██╗  ██╗██╗    ██╗███████╗███████╗██████╗  █████╗
  ██╔══██╗██╔══██╗██║ ██╔╝██╔════╝██║  ██║    ██║ ██╔╝██║    ██║██╔════╝██╔════╝██╔══██╗██╔══██╗
  ██║  ██║███████║█████╔╝ ███████╗███████║    █████╔╝ ██║ █╗ ██║█████╗  █████╗  ██████╔╝███████║
@@ -8,111 +8,196 @@
  ██████╔╝██║  ██║██║  ██╗███████║██║  ██║    ██║  ██╗╚███╔███╔╝███████╗███████╗██║  ██║██║  ██║
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=300&size=13&duration=3500&pause=1200&color=64B5F6&center=true&vCenter=true&width=560&height=40&lines=AI+%2F+ML+Engineer+%C2%B7+Full-Stack+Developer;BIT+Mesra+%C2%B7+CSE+(AI%2FML)+%C2%B7+2027;Building+systems+that+think+%26+scale." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=300&size=13&duration=3500&pause=1200&color=64B5F6&center=true&vCenter=true&width=700&height=40&lines=LLM+Engineer+%C2%B7+Multi-Agent+Systems+%C2%B7+Full-Stack+Developer;BIT+Mesra+%C2%B7+CSE+(AI%2FML)+%C2%B7+2027;Building+AI+systems+that+reason,+retrieve+%26+automate." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/daksh-kweera-2008aa289)
 [![Email](https://img.shields.io/badge/Email-333?style=flat-square&logo=gmail&logoColor=white)](mailto:kweera2005@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-333?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com)
 [![Visitor](https://komarev.com/ghpvc/?username=DakshKweera&style=flat-square&color=64B5F6&label=profile+views)](https://github.com/DakshKweera)
 
 </div>
 
 ---
 
-```
-  Daksh Kweera  ·  kweera2005@gmail.com  ·  Haldwani, Uttarakhand, India
-  ─────────────────────────────────────────────────────────────────────────
-  B.Tech CSE (AI/ML)  ·  BIT Mesra  ·  2023 – 2027  ·  CGPA 8.57 / 10
-  SDE Intern @ P2P Connect  ·  SIH '25 Winner (Top 0.1%)  ·  700+ DSA
-```
+```text
+Daksh Kweera
+Haldwani, Uttarakhand, India
 
----
+B.Tech CSE (AI/ML) @ BIT Mesra (2023–2027)
+CGPA: 8.57
 
-## About
-
-Third-year at BIT Mesra building at the intersection of **full-stack engineering** and **AI/ML systems**. I care about software that ships, scales, and thinks.
-
-Currently focused on real-time analytics, RAG architectures, and writing code that solves problems worth solving.
-
----
-
-## Experience
-
-**Software Development Engineer Intern** — P2P Connect *(Remote · Jun–Jul 2024)*
-
-- Improved AI-driven matchmaking accuracy by **28%** through research & targeted enhancements
-- Reduced chatbot error rate by **18%** via performance analysis and feedback-loop integration
-- Identified and documented **50+ platform issues**; authored guides for **10+ features**
-
----
-
-## Projects
-
-### [Dhanalysis](https://github.com/DakshKweera/dhanalysis) — Portfolio Analytics Platform
-
-> React · Node.js · Express · MongoDB · Firebase Auth · Chart.js · Recharts
-
-End-to-end portfolio analytics for Indian equity markets. Post-market snapshots at 15:35 IST, NIFTY 50 benchmarking, XIRR/CAGR/drawdown computation, rolling risk metrics, and a portfolio-aware AI layer for grounded investment insights.
-
-### [CodeLearner](https://github.com/DakshKweera/codelearner) — Code Navigation Platform
-
-> TypeScript · React · Node.js · PostgreSQL · Tree-sitter · Perplexity API · Zustand
-
-Code exploration platform with automated GitHub repo ingestion, Tree-sitter AST parsing, React Flow dependency graphs, and a RAG-powered AI assistant (Perplexity sonar-pro) that answers questions grounded in parsed code.
-
----
-
-## Stack
-
-```
-Languages   →  C++  ·  Python  ·  JavaScript  ·  TypeScript
-Frontend    →  React  ·  Tailwind CSS  ·  Chart.js  ·  React Flow  ·  Recharts
-Backend     →  Node.js  ·  Express.js  ·  REST APIs  ·  JWT / OAuth
-Databases   →  MongoDB  ·  PostgreSQL  ·  MySQL  ·  Firebase
-Tools       →  Git  ·  Vercel  ·  Postman  ·  Linux / Bash
+🏆 Smart India Hackathon 2025 Winner (Top 0.1%)
+⭐ 1000+ DSA Problems
+💻 Software Development Engineer Intern @ P2P Connect
 ```
 
 ---
 
-## Recognition
+# 👋 About Me
 
-```
-2025  ·  Smart India Hackathon — Winner        Top 0.1% nationally
-2026  ·  UIDAI Data Hackathon — Finalist       National level
-       ·  700+ problems solved                  LeetCode · GFG · Codeforces
-       ·  JEE · BITSAT · CUET · Olympiad       All qualified
+I'm a B.Tech CSE (AI/ML) student at BIT Mesra passionate about building **AI-powered software systems** that solve real problems.
+
+My interests include:
+
+- Multi-Agent AI Systems
+- LLM Engineering
+- Retrieval-Augmented Generation (RAG)
+- Backend & Distributed Systems
+- Developer Tools
+- Full Stack Engineering
+
+I enjoy taking products from idea → architecture → deployment.
+
+---
+
+# 💼 Experience
+
+## Software Development Engineer Intern
+### P2P Connect • Remote • Jun 2024 – Jul 2024
+
+- Improved AI-driven matchmaking accuracy by **28%**
+- Reduced chatbot response errors by **18%**
+- Identified and documented **50+ functional/UI bugs**, improving platform stability
+
+---
+
+# 🚀 Projects
+
+## 🧠 DataTalk — Multi-Agent Data Analytics Platform
+
+**React • TypeScript • Express • DuckDB • LLM APIs**
+
+Natural language analytics over datasets with **100K+ rows**.
+
+Features
+
+- Multi-Agent Orchestrator
+- SQL Agent
+- Python Agent
+- Search Agent
+- Automatic Agent Routing
+- Sandboxed Python Execution
+- Local DuckDB Execution
+- Interactive preprocessing pipeline
+
+---
+
+## 📈 Dhanalysis — Portfolio Analytics Platform
+
+**React • Node.js • Express • MongoDB • Firebase**
+
+Portfolio analytics platform featuring
+
+- XIRR
+- CAGR
+- Drawdown
+- Risk Metrics
+- NIFTY 50 Benchmarking
+- AI-generated portfolio insights
+
+---
+
+## 🤖 CodeLearner — AI Code Navigation Platform
+
+**React • TypeScript • PostgreSQL • Tree-sitter • RAG**
+
+Repository understanding platform featuring
+
+- GitHub Repo Ingestion
+- AST Parsing
+- Dependency Graphs
+- Repository-aware RAG
+- AI Code Assistant
+
+---
+
+# 🛠 Tech Stack
+
+```text
+Languages
+C++ • SQL • JavaScript • TypeScript
+
+Frontend
+React • TypeScript
+
+Backend
+Node.js • Express.js • FastAPI • REST APIs
+
+AI / LLM
+OpenAI APIs
+Gemini APIs
+Retrieval-Augmented Generation (RAG)
+Multi-Agent Systems
+DuckDB
+
+Databases
+MongoDB
+PostgreSQL
+MySQL
+
+Tools
+Git
+GitHub
+Docker
+Postman
+Vercel
 ```
 
 ---
 
-## Stats
+# 🏆 Achievements
+
+```text
+🥇 Smart India Hackathon 2025 Winner
+Top 0.1% among 100,000+ teams
+
+🏅 UIDAI Data Hackathon 2026
+National Finalist (Top 0.5%)
+
+🏅 Code For Purpose 2026
+National Finalist (Top 0.5%)
+
+⭐ Codeforces
+Specialist (1447)
+
+⭐ LeetCode
+Knight (1875)
+
+💯 1000+ DSA Problems
+LeetCode • Codeforces • GeeksforGeeks
+```
+
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DakshKweera&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64B5F6&icon_color=64B5F6&text_color=8b949e&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DakshKweera&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64B5F6&text_color=8b949e)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DakshKweera&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
 
-![Streak](https://streak-stats.demolab.com?user=DakshKweera&theme=github-dark-blue&hide_border=true&background=0d1117&ring=64B5F6&fire=64B5F6&currStreakLabel=64B5F6&sideLabels=8b949e&dates=8b949e)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DakshKweera&layout=compact&theme=github_dark&hide_border=true)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=DakshKweera&theme=github-compact&hide_border=true&bg_color=0d1117&color=8b949e&line=64B5F6&point=64B5F6&area=true&area_color=64B5F6)
+![Streak](https://streak-stats.demolab.com?user=DakshKweera&theme=github-dark-blue&hide_border=true)
 
 </div>
 
 ---
 
-## Pinned
+# 📌 Featured Projects
 
 <div align="center">
 
-[![Dhanalysis](https://github-readme-stats.vercel.app/api/pin/?username=DakshKweera&repo=Dhanalysis &theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64B5F6&icon_color=64B5F6&text_color=8b949e)](https://github.com/DakshKweera/dhanalysis)
-[![CodeLearner](https://github-readme-stats.vercel.app/api/pin/?username=DakshKweera&repo=CodeLearner  &theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64B5F6&icon_color=64B5F6&text_color=8b949e)](https://github.com/DakshKweera/codelearner)
+[![DataTalk](https://github-readme-stats.vercel.app/api/pin/?username=DakshKweera&repo=DataTalk&theme=github_dark)](https://github.com/DakshKweera/DataTalk)
+
+[![CodeLearner](https://github-readme-stats.vercel.app/api/pin/?username=DakshKweera&repo=CodeLearner&theme=github_dark)](https://github.com/DakshKweera/CodeLearner)
+
+[![Dhanalysis](https://github-readme-stats.vercel.app/api/pin/?username=DakshKweera&repo=Dhanalysis&theme=github_dark)](https://github.com/DakshKweera/Dhanalysis)
 
 </div>
-
-> [→ All repositories](https://github.com/DakshKweera?tab=repositories)
 
 ---
 
 <div align="center">
-<sub>Building things worth building · Haldwani, IN</sub>
+
+### Building AI systems that reason, retrieve and automate.
+
 </div>
