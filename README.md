@@ -54,7 +54,7 @@ B.Tech CSE (AI/ML) student at **BIT Mesra** (2023–2027), building AI-powered s
 <tr>
 <td width="33%" valign="top">
 
-### 🧠 [DataTalk](https://github.com/DakshKweera/DataTalk)
+### 🧠 [DataTalk](https://github.com/Dakshkweera/Natwest-Hackathon)
 **Multi-Agent Data Analytics Platform**
 
 `React` `TypeScript` `Express` `DuckDB` `LLM APIs`
