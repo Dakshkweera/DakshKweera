@@ -177,9 +177,6 @@ Pipeline for automated email processing and response generation.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=DakshKweera&show_icons=true&theme=github_dark&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DakshKweera&layout=compact&theme=github_dark&hide_border=true" width="42%" />
-
 <img src="https://streak-stats.demolab.com?user=DakshKweera&theme=github-dark-blue&hide_border=true" width="60%" />
 
 </div>
